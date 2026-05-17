@@ -1,0 +1,91 @@
+body {
+    background-color: #f0f4f8;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    display: block;             /* Cambiado de grid a block para que el texto fluya libremente */
+    text-align: center;         /* Centra el título horizontalmente */
+    padding: 30px 20px;         /* Le da una buena altura de fondo al contenedor rojo */
+    background-color: #dc1919; 
+    color: #ffffff;
+}
+
+/* Ocultar por completo la imagen del logo dentro del header */
+header img {
+    display: none;              /* Desaparece la imagen del mapa de bits/iconos */
+}
+
+/* Asegurar que el título o enlaces ocupen todo el espacio y no se rompan en líneas verticales */
+header h1, header h2, header div {
+    margin: 0 auto;
+    max-width: 80%;             /* Evita que el texto toque los bordes de la pantalla */
+    display: inline-block;      /* Permite una lectura horizontal natural */
+}
+/* 3. Main */
+main {
+    width: 90%;
+    margin: auto;
+}
+
+section {
+    margin-top: 70px;           
+    background-color: #dee2e6;  
+}
+
+/* 5. Noticia Principal */
+#noticia-principal {
+    display: grid;              
+    grid-template-rows: auto auto auto; /* Adaptable al contenido de forma proporcional */
+    gap: 15px;
+}
+
+/* 6. Articles */
+article {
+    background-color: #ffffff;  
+    color: #2c3e50;             
+    padding: 15px;              
+    
+    display: grid;              
+    grid-template-rows: auto auto auto; 
+    gap: 15px; /* Espaciado uniforme controlado por el Grid */
+    align-items: stretch; /* Estira el fondo de los h2 de extremo a extremo */
+}
+
+/* Control estricto del orden visual dentro de los Articles */
+article h2 {
+    grid-row: 1; /* Forzar el título al inicio (Arriba) */
+}
+
+article img {
+    grid-row: 2; /* Forzar la imagen al medio como encabezado del cuerpo */
+    width: 100%; /* Ocupa todo el ancho del contenedor */
+    height: auto; /* Proporcionalidad perfecta sin estiramientos */
+    object-fit: cover; 
+}
+
+article p {
+    grid-row: 3; /* Forzar el texto al final */
+}
+
+/* 7. Títulos h2 */
+h2 {
+    color: #ffffff;
+    background-color: #ff6b6b;
+    padding: 20px;
+    margin: 0; /* Evita colisiones de márgenes gracias al gap del Grid */
+}
+
+/* 8. Párrafos */
+p {
+    padding: 15px;
+    margin: 0;
+}
+
+/* 9. Imágenes genéricas (Fuera de los artículos) */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
